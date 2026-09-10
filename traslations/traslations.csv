@@ -1,0 +1,100 @@
+keys,en,es
+UI_PLAY,Play,Jugar
+UI_OPTION,Options,Opciones
+UI_EXIT,Exit,Salir
+UI_SYSTEM_LABEL,System,Sistema
+UI_SYSTEM_DIE_MESSAGE,has died,ah muerto
+UI_DESC_LABEL_NAME,Name,Nombre
+UI_DESC_LABEL_AGE,Age,Edad
+UI_DESC_LABEL_HEIGHT,Height,Altura
+UI_DESC_LABEL_BLOODTYPE,Blood type,Tipo de sangre
+UI_DESC_LABEL_SEX,Sex,Sexo
+UI_SEX_M_LABEL,Man,Hombre
+UI_SEX_F_LABEL,Woman,Mujer
+UI_MUSIC_LABEL,Music,Musica
+UI_BACK_LABEL,Back,Atrás
+UI_TUTORIAL_OFF,The tutorial opens or closes with this button,El tutorial se cierra o abre con este botón
+UI_TUTORIAL_PERSONAJE,"When the screen is red, the character is dead. Also shows the number of dead people ",Cuando la pantalla esta en rojo el personaje esta muerto. Tambien muestra la cantidad de personas muertas
+UI_TUTORIAL_CHAT,System responses,Respuestas del sistema
+UI_TUTORIAL_PERSONAJE_LR,Change character ,Cambia de personaje
+UI_TUTORIAL_PERSONAJE_PANEL,"Shows Information, Symptoms, and Eliminations. 3 panels that switch between each other.","Muestra Información, Síntomas y Eliminaciones. 3 panels que se intercambian."
+UI_TUTORIAL_TECLADO,Press the arrows to switch panel,Presiona las flechas para cambiar de panel
+UI_TUTORIAL_BOOK,Press the book to open the parasite description,Presiona el libro para abrir la descripción de los parásitos
+UI_TUTORIAL_CLOCK,Time limit to find the parasite,Tiempo limite para encontrar el parasito
+UI_TUTORIAL_OB,Discover the parasite by its death pattern and then who is the host being controlled by the parasite by checking their symptoms to apply a matching elimination,Descubre el parasito por su patrón de muerte y luego quien es el huésped que esta controlando el parasito comprobando sus síntomas para aplicarle una eliminación acorde 
+UI_INFO_LABEL,Information,Información
+UI_ELIMINATION_LABEL,Elimination,Eliminación
+UI_SYMPTOM_LABEL,Symptoms,Síntomas
+UI_PATTNER,Pattern,Patrón
+UI_GAME_OVER_T,Eradicated ,Erradicado
+UI_GAME_OVER_F,Time's up ,Tiempo agotado
+UI_GAME_OVER_T_DESC,has been eliminated ,ah sido eliminado
+UI_GAME_OVER_F_DESC,has eradicated the entire shelter ,ah erradicado todo el refugio
+P_NAME_A,Silent ,Silencioso
+P_PATT_DESC_BOOK_A,Always kills the youngest of the group ,Siempre mata al mas joven del grupo
+E_GAS_NAME,Deadly gas ,Gas mortal
+E_GAS_BOOK,Supplies a gas with elimination enzymes ,Suministra un gas con encimas de eliminación
+E_GAS_DESC_T,The gas is killing the parasite ,El gas esta matando al parasito
+E_GAS_DESC_F,The gas had no effect ,El gas no hizo efecto
+E_GAS_RESULT_T,Reacts,Reacciona
+E_GAS_RESULT_F,Does not react ,No reacciona
+P_NAME_B,Hunter ,Cazador
+P_PATT_DESC_BOOK_B,Always prioritizes women,Siempre prioriza mujeres
+E_SIREN_NAME,Siren,Sirena
+E_SIREN_BOOK,Emitting a loud sound eliminates the parasite ,Emitir un sonido pronunciado elimina el parasito
+E_SIREN_DESC_T,The siren is destroying the parasite ,La sirena esta destruyendo al parasito
+E_SIREN_DESC_F,The siren had no effect ,La sirena no causo ningún efecto
+E_SIREN_RESULT_T,Reacts ,Reacciona
+E_SIREN_RESULT_F,Does not react ,No reacciona
+P_NAME_C,Suffocator ,Sofocador
+P_PATT_DESC_BOOK_C,Always prioritizes men ,siempre prioriza hombres
+E_TEMP_NAME,High Temperature ,Temperatura Alta
+E_TEMP_BOOK,Overheats the room to make it uncomfortable ,Sobrecalienta la habitación para incomodarlo
+E_TEMP_DESC_T,The heat is destroying the parasite ,El calor esta destruyendo al parasito
+E_TEMP_DESC_F,The heat had no effect ,El calor no provoco ningún efecto
+E_TEMP_RESULT_T,Reacts ,Reacciona
+E_TEMP_RESULT_F,Does not react ,No reacciona
+P_NAME_D,Mitocardium ,Mitocardio
+P_PATT_DESC_BOOK_D,"Loves blood type A, then B, and lastly O ",Ama el tipo de sangre A luego el B y por ultimo O
+E_ELECT_NAME,Electricity ,Electricidad
+E_ELECT_BOOK,A strong electric shock should kill it ,Una fuerte descarga de electricidad debería de matarlo
+E_ELECT_DESC_T,We almost lost the host but it survived and the parasite is eliminated ,Casi perdemos al huésped pero sobrevivió y el parasito esta eliminado
+E_ELECT_DESC_F,We almost lost the host but it had no parasite ,Casi perdemos al huésped pero no tenia ningún parasito
+E_ELECT_RESULT_T,Reacts ,Reacciona
+E_ELECT_RESULT_F,Does not react ,No reacciona
+S_ABDOM_NAME,Abdominal Pain ,Dolor Abdominal
+S_ABDOM_DESC_T,There is a strange sensation in their abdomen ,Hay una sensación extraña en su abdomen
+S_ABDOM_DESC_F,Totally normal ,Totalmente normal
+S_ABDOM_RESULT_T,Confirmed ,Confirmado
+S_ABDOM_RESULT_F,None ,Ninguno
+S_ABDOM_DESC_BOOK,Usually presents abdominal pain ,Suele presentar dolor abdominal
+S_BVEINS_NAME,Black Veins ,Venas Negras
+S_BVEINS_DESC_T,Their veins are completely black ,Sus venas están totalmente negras
+S_BVEINS_DESC_F,Their veins have a normal color ,Sus venas tiene color normal
+S_BVEINS_RESULT_T,Confirmed ,Confirmado
+S_BVEINS_RESULT_F,Normal ,Normales
+S_BVEINS_DESC_BOOK,Usually has black veins ,Suele tener las venas negras
+S_PUPILS_NAME,Pupils ,Pupilas
+S_PUPILS_DESC_T,Abnormally dilated pupils ,Pupilas anormalmente dilatadas
+S_PUPILS_DESC_F,Pupils react to light normally ,Pupilas reaccionan a la luz normalmente
+S_PUPILS_RESULT_T,Confirmed ,Dilatadas
+S_PUPILS_RESULT_F,Normal ,Normales
+S_PUPILS_DESC_BOOK,It's very common to see their pupils dilated and not reacting to light ,Es muy común ver sus pupilas dilatadas que no reaccionan a la luz
+S_FEVER_NAME,Fever ,Fiebre
+S_FEVER_DESC_T,Their temperature is too high ,Su temperatura es demasiado alta
+S_FEVER_DESC_F,Normal temperature ,Temperatura normal
+S_FEVER_RESULT_T,High ,Alta
+S_FEVER_RESULT_F,Normal ,Normal
+S_FEVER_DESC_BOOK,Usually presents a very high fever ,Normalmente presenta una fiebre muy alta
+S_INSOM_NAME,Insomnia ,Insomnio
+S_INSOM_DESC_T,They haven't slept in two nights ,Hace dos noches que no duerme
+S_INSOM_DESC_F,Normal sleep cycle ,Ciclo de sueño normal
+S_INSOM_RESULT_T,Sleep-deprived ,Trasnochado
+S_INSOM_RESULT_F,Normal ,Normal
+S_INSOM_DESC_BOOK,It's almost impossible for the host to sleep ,Es casi imposible que el huésped pueda dormir
+S_SPASM_NAME,Spasms ,Espasmos
+S_SPASM_DESC_T,The host has spontaneous spasms ,El huésped tiene espasmos espontáneos
+S_SPASM_DESC_F,No recognizable spasm pattern ,Ningún patrón de espasmo reconocido
+S_SPASM_RESULT_T,Confirmed ,Confirmado
+S_SPASM_RESULT_F,None,Ninguno
+S_SPASM_DESC_BOOK,The parasite usually causes sporadic spasms ,El parasito suele causar espasmos esporádicos

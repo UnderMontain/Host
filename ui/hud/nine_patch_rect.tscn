@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://buxc2uiywkntd"]
+
+[ext_resource type="Texture2D" uid="uid://pa0wdceaju7p" path="res://asset/etc/TextBox.png" id="1_won3k"]
+[ext_resource type="Theme" uid="uid://413qqn4qt3bg" path="res://setting/theme_base.tres" id="2_pyvuh"]
+
+[node name="NinePatchRect" type="NinePatchRect" unique_id=633033872]
+offset_left = 87.0
+offset_top = 21.0
+offset_right = 158.0
+offset_bottom = 74.0
+texture = ExtResource("1_won3k")
+region_rect = Rect2(0, 0, 48, 48)
+patch_margin_left = 5
+patch_margin_top = 6
+patch_margin_right = 6
+patch_margin_bottom = 5
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=2066013907]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 6
+theme_override_constants/margin_top = 7
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 6
+
+[node name="RichTextLabel" type="RichTextLabel" parent="MarginContainer" unique_id=1546203123]
+layout_mode = 2
+theme = ExtResource("2_pyvuh")
+theme_override_font_sizes/normal_font_size = 7
+text = "Imagen del personaje. Si la pantalla es roja el personaje esta muerto dwad adw aw dad awd aw daw daw aw daw daw dawd awd awd awd aw dawd awd awd aw dawd awd a"
+fit_content = true
+scroll_following = true
+autowrap_mode = 2

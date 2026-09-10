@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://b0bbgwr4l22m1"]
+
+[ext_resource type="Script" uid="uid://dhng0bowbqadg" path="res://ui/hud/desktop_button.gd" id="1_o4yud"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gkot8"]
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kfbl3"]
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="Animation" id="Animation_o4yud"]
+length = 0.001
+
+[sub_resource type="Animation" id="Animation_w04sh"]
+resource_name = "hover_button"
+length = 0.6666667
+
+[sub_resource type="Animation" id="Animation_3j2kw"]
+resource_name = "press_button"
+length = 0.76666665
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:texture_pressed:region")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.16666667, 0.34, 0.52),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [Rect2(0, 0, 32, 32), Rect2(32, 0, 32, 32), Rect2(64, 0, 32, 32), Rect2(96, 0, 32, 32)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_w04sh"]
+_data = {
+&"RESET": SubResource("Animation_o4yud"),
+&"hover_button": SubResource("Animation_w04sh"),
+&"press_button": SubResource("Animation_3j2kw")
+}
+
+[node name="DesktopButton" type="TextureButton" unique_id=1002225830]
+z_index = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -288.0
+offset_bottom = -148.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = SubResource("AtlasTexture_gkot8")
+texture_pressed = SubResource("AtlasTexture_kfbl3")
+script = ExtResource("1_o4yud")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=379414588]
+libraries/ = SubResource("AnimationLibrary_w04sh")
+autoplay = &"RESET"

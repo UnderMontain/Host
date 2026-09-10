@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Character" format=3 uid="uid://cjmknqs3uw3wo"]
+
+[ext_resource type="Texture2D" uid="uid://eeb3bk41t00q" path="res://asset/characters/persons2.png" id="1_fcqra"]
+[ext_resource type="Script" uid="uid://d1u7lndlox8yw" path="res://resource/character.gd" id="1_xerxj"]
+
+[resource]
+script = ExtResource("1_xerxj")
+id = "c_b"
+normal_portrait = ExtResource("1_fcqra")
+age = 36
+blood_type = "A"
+sex = "M"
+name_key = "Michael"
+metadata/_custom_type_script = "uid://d1u7lndlox8yw"

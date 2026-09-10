@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Symptom" format=3 uid="uid://l1qk3m6cge7a"]
+
+[ext_resource type="Texture2D" uid="uid://c70sg1kqbn5m5" path="res://asset/ui/circulotiempo18x18.png" id="1_08iud"]
+[ext_resource type="Script" uid="uid://3o58u4dei4ym" path="res://resource/symptom.gd" id="1_lo0lx"]
+
+[resource]
+script = ExtResource("1_lo0lx")
+id = "s_spasm"
+display_name_key = "S_SPASM_NAME"
+description_key_log_true = "S_SPASM_DESC_T"
+description_key_log_false = "S_SPASM_DESC_F"
+result_true = "S_SPASM_RESULT_T"
+result_false = "S_SPASM_RESULT_F"
+description_book = "S_SPASM_DESC_BOOK"
+cost_time_texture = ExtResource("1_08iud")
+metadata/_custom_type_script = "uid://3o58u4dei4ym"

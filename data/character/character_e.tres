@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Character" format=3 uid="uid://uah1pb6uth71"]
+
+[ext_resource type="Script" uid="uid://d1u7lndlox8yw" path="res://resource/character.gd" id="1_gmvl8"]
+[ext_resource type="Texture2D" uid="uid://dffcsstvidbtu" path="res://asset/characters/persons5.png" id="1_w8rks"]
+
+[resource]
+script = ExtResource("1_gmvl8")
+id = "c_e"
+normal_portrait = ExtResource("1_w8rks")
+age = 59
+blood_type = "A"
+sex = "M"
+name_key = "Bernard"
+metadata/_custom_type_script = "uid://d1u7lndlox8yw"

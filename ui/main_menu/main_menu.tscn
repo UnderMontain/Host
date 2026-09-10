@@ -1,0 +1,598 @@
+[gd_scene format=3 uid="uid://dh0ogti1gkct1"]
+
+[ext_resource type="Script" uid="uid://dlgghju811ii" path="res://ui/main_menu/main_menu.gd" id="1_mu8pm"]
+[ext_resource type="Script" uid="uid://lj4yue74g2gv" path="res://ui/main_menu/script/audio_bus_slider.gd" id="2_omy8q"]
+[ext_resource type="FontFile" uid="uid://8vbeiplsrbnh" path="res://asset/font/Electrolize-Regular.ttf" id="3_i5wg5"]
+[ext_resource type="Texture2D" uid="uid://2pyosichu3gr" path="res://asset/ui/main_menu.png" id="3_omy8q"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i5wg5"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(0, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3c04x"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(320, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_joh67"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(640, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u184e"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(960, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6mijq"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(1280, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w2r0d"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(1600, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4e78x"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(1920, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s4pem"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(2240, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xio0d"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(2560, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tf5ef"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(2880, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qao3l"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(3200, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lknku"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(3520, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u2jyo"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(3840, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bpbph"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(4160, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qewnw"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(4480, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_db6af"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(4800, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rkggs"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(5120, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1bnxd"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(5440, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3xnla"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(5760, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ln2ma"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(6080, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5pot6"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(6400, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_abcvk"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(6720, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mrexm"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(7040, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_62ljp"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(7360, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r8qe4"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(7680, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_udpxl"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(8000, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5vef8"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(8320, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5c3ki"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(8640, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rmici"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(8960, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_12g1m"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(9280, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3yal4"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(9600, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0b2c0"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(9920, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oofoc"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(10240, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ffaaf"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(10560, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qq3e3"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(10880, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_40jjn"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(11200, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f8xux"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(11520, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ejys2"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(11840, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7fbi1"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(12160, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3e2sn"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(12480, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vbv07"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(12800, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_66fhq"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(13120, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fx2s6"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(13440, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_71acb"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(13760, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_77uew"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(14080, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_amx8i"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(14400, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vovyr"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(14720, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w1sxc"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(15040, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qsc3x"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(15360, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pvq0i"]
+atlas = ExtResource("3_omy8q")
+region = Rect2(15680, 0, 320, 180)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gkot8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i5wg5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3c04x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_joh67")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u184e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6mijq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w2r0d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4e78x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s4pem")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xio0d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tf5ef")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qao3l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lknku")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u2jyo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bpbph")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qewnw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_db6af")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rkggs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1bnxd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3xnla")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ln2ma")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5pot6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_abcvk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mrexm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_62ljp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r8qe4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_udpxl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5vef8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5c3ki")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rmici")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_12g1m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3yal4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0b2c0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oofoc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ffaaf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qq3e3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_40jjn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f8xux")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ejys2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7fbi1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3e2sn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vbv07")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_66fhq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fx2s6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_71acb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_77uew")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_amx8i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vovyr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w1sxc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qsc3x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pvq0i")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 8.2
+}]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i5wg5"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_saxtv"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3c04x"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h7g2k"]
+bg_color = Color(0, 0, 0, 1)
+
+[node name="MainMenu" type="CanvasLayer" unique_id=2084906126 node_paths=PackedStringArray("opcion_menu", "music_volumen_slider", "sfx_volumen_slider")]
+script = ExtResource("1_mu8pm")
+opcion_menu = NodePath("OpcionMenu")
+music_volumen_slider = NodePath("OpcionMenu/VBoxContainer2/VBoxContainer/MusicVolumenSlider")
+sfx_volumen_slider = NodePath("OpcionMenu/VBoxContainer2/VBoxContainer/SFXVolumenSlider")
+
+[node name="Menu" type="Control" parent="." unique_id=272142129]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Menu" unique_id=1029381680]
+position = Vector2(160, 90)
+sprite_frames = SubResource("SpriteFrames_gkot8")
+autoplay = "default"
+frame_progress = 0.1799758
+
+[node name="Button" type="Button" parent="Menu" unique_id=404887472]
+custom_minimum_size = Vector2(40, 20)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 110.0
+offset_top = 7.0
+offset_right = 150.0
+offset_bottom = 27.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.7490196, 0.59607846, 0.4, 1)
+theme_override_fonts/font = ExtResource("3_i5wg5")
+theme_override_font_sizes/font_size = 6
+theme_override_styles/normal = SubResource("StyleBoxFlat_i5wg5")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_saxtv")
+theme_override_styles/hover = SubResource("StyleBoxFlat_3c04x")
+
+[node name="Label" type="Label" parent="Menu/Button" unique_id=601280886]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_colors/font_color = Color(0.8720582, 0.7589051, 0.6293027, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.11764706)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.8392157)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("3_i5wg5")
+theme_override_font_sizes/font_size = 9
+text = "UI_PLAY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button2" type="Button" parent="Menu" unique_id=1728672718]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 125.0
+offset_top = 54.0
+offset_right = 154.0
+offset_bottom = 71.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.7490196, 0.59607846, 0.4, 1)
+theme_override_fonts/font = ExtResource("3_i5wg5")
+theme_override_font_sizes/font_size = 6
+theme_override_styles/normal = SubResource("StyleBoxFlat_i5wg5")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_saxtv")
+theme_override_styles/hover = SubResource("StyleBoxFlat_3c04x")
+
+[node name="Label" type="Label" parent="Menu/Button2" unique_id=467340262]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -13.5
+offset_top = -3.5
+offset_right = 13.5
+offset_bottom = 3.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.8720582, 0.7589051, 0.6293027, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.11764706)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("3_i5wg5")
+theme_override_font_sizes/font_size = 5
+text = "UI_OPTION"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button3" type="Button" parent="Menu" unique_id=326338451]
+custom_minimum_size = Vector2(25, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 69.0
+offset_top = 55.0
+offset_right = 94.0
+offset_bottom = 71.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.7490196, 0.59607846, 0.4, 1)
+theme_override_fonts/font = ExtResource("3_i5wg5")
+theme_override_font_sizes/font_size = 6
+theme_override_styles/normal = SubResource("StyleBoxFlat_i5wg5")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_saxtv")
+theme_override_styles/hover = SubResource("StyleBoxFlat_3c04x")
+
+[node name="Label" type="Label" parent="Menu/Button3" unique_id=1933267755]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.8720582, 0.7589051, 0.6293027, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.11764706)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.8392157)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_i5wg5")
+theme_override_font_sizes/font_size = 5
+text = "UI_EXIT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OpcionMenu" type="Control" parent="." unique_id=646300231]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="OpcionMenu" unique_id=582718476]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_h7g2k")
+
+[node name="OptionButton" type="OptionButton" parent="OpcionMenu" unique_id=1297093746]
+layout_mode = 0
+offset_right = 101.0
+offset_bottom = 31.0
+selected = 0
+item_count = 2
+popup/item_0/text = "english"
+popup/item_0/id = 0
+popup/item_1/text = "español"
+popup/item_1/id = 1
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="OpcionMenu" unique_id=1420935507]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -62.0
+offset_top = -69.5
+offset_right = 62.0
+offset_bottom = 69.5
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="OpcionMenu/VBoxContainer2" unique_id=26555175]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 2
+theme_override_constants/separation = 1
+alignment = 1
+
+[node name="Label" type="Label" parent="OpcionMenu/VBoxContainer2/VBoxContainer" unique_id=1170421487]
+layout_mode = 2
+text = "UI_MUSIC_LABEL"
+horizontal_alignment = 1
+
+[node name="MusicVolumenSlider" type="HSlider" parent="OpcionMenu/VBoxContainer2/VBoxContainer" unique_id=550749553]
+layout_mode = 2
+max_value = 1.0
+step = 0.01
+value = 1.0
+script = ExtResource("2_omy8q")
+
+[node name="Label2" type="Label" parent="OpcionMenu/VBoxContainer2/VBoxContainer" unique_id=1663327500]
+layout_mode = 2
+text = "SFX"
+horizontal_alignment = 1
+
+[node name="SFXVolumenSlider" type="HSlider" parent="OpcionMenu/VBoxContainer2/VBoxContainer" unique_id=1908241241]
+layout_mode = 2
+value = 100.0
+
+[node name="Back" type="Button" parent="OpcionMenu/VBoxContainer2" unique_id=1085489649]
+layout_mode = 2
+text = "UI_BACK_LABEL"
+
+[connection signal="pressed" from="Menu/Button" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="Menu/Button2" to="." method="_on_option_pressed"]
+[connection signal="pressed" from="Menu/Button3" to="." method="_exit_game"]
+[connection signal="item_selected" from="OpcionMenu/OptionButton" to="." method="_on_translation_selected"]
+[connection signal="pressed" from="OpcionMenu/VBoxContainer2/Back" to="." method="_on_option_pressed"]

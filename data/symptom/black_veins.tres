@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Symptom" format=3 uid="uid://dmrjbrdaeigbe"]
+
+[ext_resource type="Script" uid="uid://3o58u4dei4ym" path="res://resource/symptom.gd" id="1_8lu0k"]
+[ext_resource type="Texture2D" uid="uid://c70sg1kqbn5m5" path="res://asset/ui/circulotiempo18x18.png" id="1_p47sl"]
+
+[resource]
+script = ExtResource("1_8lu0k")
+id = "s_blackveins"
+display_name_key = "S_BVEINS_NAME"
+description_key_log_true = "S_BVEINS_DESC_T"
+description_key_log_false = "S_BVEINS_DESC_F"
+result_true = "S_BVEINS_RESULT_T"
+result_false = "S_BVEINS_RESULT_F"
+description_book = "S_BVEINS_DESC_BOOK"
+cost_time_texture = ExtResource("1_p47sl")
+metadata/_custom_type_script = "uid://3o58u4dei4ym"

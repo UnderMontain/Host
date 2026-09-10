@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Character" format=3 uid="uid://sexpnrns1lwk"]
+
+[ext_resource type="Texture2D" uid="uid://b80kjd3k1uivt" path="res://asset/characters/persons8.png" id="1_hs71t"]
+[ext_resource type="Script" uid="uid://d1u7lndlox8yw" path="res://resource/character.gd" id="1_sf711"]
+
+[resource]
+script = ExtResource("1_sf711")
+id = "c_h"
+normal_portrait = ExtResource("1_hs71t")
+age = 31
+blood_type = "B"
+sex = "M"
+name_key = "Marcus"
+metadata/_custom_type_script = "uid://d1u7lndlox8yw"

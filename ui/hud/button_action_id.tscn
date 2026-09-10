@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://cmtak446ar6ot"]
+
+[ext_resource type="Script" uid="uid://hm5gpl5kds4e" path="res://ui/hud/button_action_id.gd" id="1_pecul"]
+[ext_resource type="Theme" uid="uid://413qqn4qt3bg" path="res://setting/theme_base.tres" id="2_jtqsc"]
+[ext_resource type="Texture2D" uid="uid://c70sg1kqbn5m5" path="res://asset/ui/circulotiempo18x18.png" id="2_ulb0t"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gunnj"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+draw_center = false
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_j35ge"]
+bg_color = Color(0.6, 0.6, 0.6, 0.2)
+
+[node name="ButtonActionID" type="HBoxContainer" unique_id=476473729]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -132.0
+offset_bottom = -158.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pecul")
+
+[node name="TextDesc" type="Button" parent="." unique_id=589061379]
+layout_mode = 2
+theme = ExtResource("2_jtqsc")
+theme_override_colors/font_color = Color(0.74509805, 0.9529412, 0.53333336, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_gunnj")
+theme_override_styles/hover = SubResource("StyleBoxFlat_j35ge")
+text = "Temperatura: ? ="
+
+[node name="TimeTexture" type="TextureRect" parent="." unique_id=38250732]
+layout_mode = 2
+texture = ExtResource("2_ulb0t")
+stretch_mode = 5

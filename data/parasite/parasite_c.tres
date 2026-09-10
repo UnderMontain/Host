@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="ParasiteType" format=3 uid="uid://d3fwxtbrfhci7"]
+
+[ext_resource type="Texture2D" uid="uid://cmfxwytcp8222" path="res://asset/ui/circulotiempo2_18x18.png" id="1_6ifma"]
+[ext_resource type="Script" uid="uid://hen87iwijc87" path="res://resource/parasite_type.gd" id="1_r1jlp"]
+[ext_resource type="Texture2D" uid="uid://b5wer50nqyh07" path="res://asset/parasite/gusanosfotos.png" id="2_iwnta"]
+[ext_resource type="AudioStream" uid="uid://4b5apybwyjq2" path="res://asset/sound/elimination/caldera.mp3" id="3_sopfs"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_njmne"]
+atlas = ExtResource("2_iwnta")
+region = Rect2(216, 0, 108, 96)
+
+[resource]
+script = ExtResource("1_r1jlp")
+id = "p_c"
+display_name_key = "P_NAME_C"
+texture_icon = SubResource("AtlasTexture_njmne")
+kill_pattern = "men"
+kill_pattern_description = "P_PATT_DESC_BOOK_C"
+guaranteed_symptom_ids = Array[String](["s_fever", "s_pupils"])
+way_to_kill_id = "e_temp"
+way_to_kill_name = "E_TEMP_NAME"
+way_to_kill_description = "E_TEMP_BOOK"
+way_to_kill_key_log_true = "E_TEMP_DESC_T"
+way_to_kill_key_log_false = "E_TEMP_DESC_F"
+result_true = "E_TEMP_RESULT_T"
+result_false = "E_TEMP_RESULT_F"
+sound_elimination = ExtResource("3_sopfs")
+cost_texture_elimination = ExtResource("1_6ifma")
+metadata/_custom_type_script = "uid://hen87iwijc87"

@@ -1,0 +1,1140 @@
+[gd_scene format=3 uid="uid://d4na34moinr15"]
+
+[ext_resource type="Script" uid="uid://cj22qm763o7j3" path="res://scene/level.gd" id="1_7g0b6"]
+[ext_resource type="Theme" uid="uid://413qqn4qt3bg" path="res://setting/theme_base.tres" id="2_36wlx"]
+[ext_resource type="Texture2D" uid="uid://dbog4j2rycrma" path="res://asset/ui/flechas_keyboard.png" id="2_gunnj"]
+[ext_resource type="Texture2D" uid="uid://ej7mdw0pglnl" path="res://asset/ui/uiescritorio.png" id="3_dmi07"]
+[ext_resource type="Texture2D" uid="uid://6k014gcjc3nj" path="res://asset/characters/persons1.png" id="3_ismto"]
+[ext_resource type="Shader" uid="uid://ls283s46jv2u" path="res://shader/ctr_vhs.gdshader" id="4_7g0b6"]
+[ext_resource type="PackedScene" uid="uid://b0bbgwr4l22m1" path="res://ui/hud/desktop_button.tscn" id="4_kfbl3"]
+[ext_resource type="PackedScene" uid="uid://dkqakw6762ekq" path="res://ui/hud/dialogue_bubble.tscn" id="4_ukt71"]
+[ext_resource type="Texture2D" uid="uid://cd3d6c1cw2uno" path="res://asset/ui/BotonesPersonasIzqAnimacion32x32.png" id="5_3u5es"]
+[ext_resource type="Texture2D" uid="uid://elexvjqmhsat" path="res://asset/ui/Libro.png" id="6_60efd"]
+[ext_resource type="PackedScene" uid="uid://cmtak446ar6ot" path="res://ui/hud/button_action_id.tscn" id="6_gunnj"]
+[ext_resource type="Texture2D" uid="uid://bqmns7u7gg2mm" path="res://asset/etc/tutorialboton.png" id="6_rd7b3"]
+[ext_resource type="Texture2D" uid="uid://dvoyuqxvo7ebr" path="res://asset/ui/LibretaFija.png" id="7_aw33w"]
+[ext_resource type="Texture2D" uid="uid://b5wer50nqyh07" path="res://asset/parasite/gusanosfotos.png" id="9_oxop7"]
+[ext_resource type="Texture2D" uid="uid://cpsrhriv66syx" path="res://asset/ui/hojaanim.png" id="10_ktmlt"]
+[ext_resource type="Texture2D" uid="uid://do6l4id02su0s" path="res://asset/ui/Tiempo.png" id="12_ow60o"]
+[ext_resource type="FontFile" uid="uid://fbyy6sdpty7i" path="res://asset/font/Abuget.ttf" id="18_qucoa"]
+[ext_resource type="Texture2D" uid="uid://o4uhteoxwm1h" path="res://asset/ui/Tutorial.png" id="18_rd7b3"]
+[ext_resource type="FontFile" uid="uid://lkq4tovy4whj" path="res://asset/font/LandRunCaption-Regular.ttf" id="19_qucoa"]
+[ext_resource type="Texture2D" uid="uid://pa0wdceaju7p" path="res://asset/etc/TextBox.png" id="19_tb2sr"]
+[ext_resource type="Texture2D" uid="uid://cba6eo1necnjl" path="res://asset/ui/Marcadores.png" id="20_tb2sr"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kfbl3"]
+atlas = ExtResource("2_gunnj")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_3u5es"]
+load_path = "res://.godot/imported/BotonesPersonasDerAnimacion32x32.png-736aa6b3904a5b5627ee6a2d2a8c7e4c.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3u5es"]
+atlas = SubResource("CompressedTexture2D_3u5es")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_kfbl3"]
+load_path = "res://.godot/imported/BotonesPersonasDerAnimacion32x32.png-736aa6b3904a5b5627ee6a2d2a8c7e4c.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w04sh"]
+atlas = SubResource("CompressedTexture2D_kfbl3")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_60efd"]
+atlas = ExtResource("5_3u5es")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ow60o"]
+atlas = ExtResource("5_3u5es")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ns1e4"]
+atlas = ExtResource("6_60efd")
+region = Rect2(0, 0, 80, 36)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tb2sr"]
+atlas = ExtResource("6_rd7b3")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_fd4fb"]
+shader = ExtResource("4_7g0b6")
+shader_parameter/overlay = false
+shader_parameter/scanlines_opacity = 0.4
+shader_parameter/scanlines_width = 0.25
+shader_parameter/grille_opacity = 0.3
+shader_parameter/resolution = Vector2(640, 480)
+shader_parameter/pixelate = false
+shader_parameter/roll = true
+shader_parameter/roll_speed = 1.0
+shader_parameter/roll_size = 20.00000095
+shader_parameter/roll_variation = 0.6640000282801201
+shader_parameter/distort_intensity = 0.0010000000475
+shader_parameter/noise_opacity = 0.4
+shader_parameter/noise_speed = 5.0
+shader_parameter/static_noise_intensity = 0.06
+shader_parameter/aberration = 0.02200004854500004
+shader_parameter/brightness = 1.4
+shader_parameter/discolor = false
+shader_parameter/warp_amount = 1.92800009158
+shader_parameter/clip_warp = false
+shader_parameter/vignette_intensity = 0.4
+shader_parameter/vignette_opacity = 0.318000015105
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gkot8"]
+bg_color = Color(0.52156866, 0.54901963, 0.31764707, 0.13725491)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_gkot8"]
+shader = ExtResource("4_7g0b6")
+shader_parameter/overlay = false
+shader_parameter/scanlines_opacity = 0.11200000532
+shader_parameter/scanlines_width = 0.1630000077425
+shader_parameter/grille_opacity = 0.3
+shader_parameter/resolution = Vector2(640, 480)
+shader_parameter/pixelate = false
+shader_parameter/roll = true
+shader_parameter/roll_speed = 1.0
+shader_parameter/roll_size = 20.00000095
+shader_parameter/roll_variation = 0.6640000282801201
+shader_parameter/distort_intensity = 0.0010000000475
+shader_parameter/noise_opacity = 0.2350000111625
+shader_parameter/noise_speed = 5.0
+shader_parameter/static_noise_intensity = 0.22000001045
+shader_parameter/aberration = 0.03
+shader_parameter/brightness = 1.4
+shader_parameter/discolor = true
+shader_parameter/warp_amount = 0.6400000304
+shader_parameter/clip_warp = false
+shader_parameter/vignette_intensity = 0.775
+shader_parameter/vignette_opacity = 0.1830000086925
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hb842"]
+shader = ExtResource("4_7g0b6")
+shader_parameter/overlay = false
+shader_parameter/scanlines_opacity = 0.30000001425
+shader_parameter/scanlines_width = 0.25
+shader_parameter/grille_opacity = 0.3
+shader_parameter/resolution = Vector2(640, 480)
+shader_parameter/pixelate = false
+shader_parameter/roll = true
+shader_parameter/roll_speed = 2.0
+shader_parameter/roll_size = 4.00000019
+shader_parameter/roll_variation = 1.8
+shader_parameter/distort_intensity = 0.0010000000475
+shader_parameter/noise_opacity = 0.4
+shader_parameter/noise_speed = 5.0
+shader_parameter/static_noise_intensity = 0.06
+shader_parameter/aberration = 0.02200004854500004
+shader_parameter/brightness = 1.4
+shader_parameter/discolor = true
+shader_parameter/warp_amount = 0.50800002413
+shader_parameter/clip_warp = false
+shader_parameter/vignette_intensity = 0.4
+shader_parameter/vignette_opacity = 0.318000015105
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_15g7n"]
+shader = ExtResource("4_7g0b6")
+shader_parameter/overlay = false
+shader_parameter/scanlines_opacity = 0.4
+shader_parameter/scanlines_width = 0.25
+shader_parameter/grille_opacity = 0.3
+shader_parameter/resolution = Vector2(640, 480)
+shader_parameter/pixelate = true
+shader_parameter/roll = true
+shader_parameter/roll_speed = 8.0
+shader_parameter/roll_size = 15.0
+shader_parameter/roll_variation = 1.8
+shader_parameter/distort_intensity = 0.05
+shader_parameter/noise_opacity = 0.4
+shader_parameter/noise_speed = 5.0
+shader_parameter/static_noise_intensity = 0.06
+shader_parameter/aberration = 0.03
+shader_parameter/brightness = 1.4
+shader_parameter/discolor = true
+shader_parameter/warp_amount = 1.0
+shader_parameter/clip_warp = false
+shader_parameter/vignette_intensity = 0.4
+shader_parameter/vignette_opacity = 0.5
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_np7bi"]
+atlas = ExtResource("12_ow60o")
+region = Rect2(496, 0, 31, 20)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rd7b3"]
+texture = ExtResource("19_tb2sr")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 7.0
+texture_margin_bottom = 6.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rd7b3"]
+atlas = ExtResource("9_oxop7")
+region = Rect2(108, 0, 108, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oxop7"]
+atlas = ExtResource("10_ktmlt")
+region = Rect2(0, 0, 320, 180)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qucoa"]
+atlas = ExtResource("20_tb2sr")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_saxtv"]
+atlas = ExtResource("20_tb2sr")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d37jh"]
+atlas = ExtResource("20_tb2sr")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e371o"]
+atlas = ExtResource("20_tb2sr")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_np7bi"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="Animation" id="Animation_ktmlt"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BookParasite/NextAnimationTexture:texture:region")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Rect2(0, 0, 320, 180)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("BookParasite:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 180)]
+}
+
+[sub_resource type="Animation" id="Animation_gunnj"]
+resource_name = "close_libreta"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BookParasite:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 180)]
+}
+
+[sub_resource type="Animation" id="Animation_oxop7"]
+resource_name = "next_page"
+length = 0.6333333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BookParasite/NextAnimationTexture:texture:region")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.19999999, 0.23333335, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [Rect2(320, 0, 320, 180), Rect2(640, 0, 320, 180), Rect2(960, 0, 320, 180), Rect2(1280, 0, 320, 180), Rect2(1600, 0, 320, 180), Rect2(1920, 0, 320, 180), Rect2(2240, 0, 320, 180), Rect2(2560, 0, 320, 180), Rect2(2880, 0, 320, 180), Rect2(3200, 0, 320, 180), Rect2(3520, 0, 320, 180), Rect2(3840, 0, 320, 180), Rect2(4160, 0, 320, 180), Rect2(4480, 0, 320, 180), Rect2(4800, 0, 320, 180), Rect2(5120, 0, 320, 180), Rect2(5440, 0, 320, 180), Rect2(5760, 0, 320, 180), Rect2(6080, 0, 320, 180)]
+}
+
+[sub_resource type="Animation" id="Animation_j35ge"]
+resource_name = "open_libreta"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BookParasite:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.20000002),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 180), Vector2(0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_gunnj"]
+_data = {
+&"RESET": SubResource("Animation_ktmlt"),
+&"close_libreta": SubResource("Animation_gunnj"),
+&"next_page": SubResource("Animation_oxop7"),
+&"open_libreta": SubResource("Animation_j35ge")
+}
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fd4fb"]
+texture = ExtResource("19_tb2sr")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 7.0
+texture_margin_bottom = 6.0
+
+[node name="Level" type="Control" unique_id=2022511895 node_paths=PackedStringArray("bubble_logs_container", "portrait", "ctr_shaders", "time_clock_texture", "panels", "syntom_panel", "elimination_panel", "parasite_name_label", "parasite_pattner_label", "symptom_desc_label", "elimination_desc_label", "texture_parasite", "name_label", "age_label", "sex_label", "blood_label")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7g0b6")
+bubble_logs_container = NodePath("CharacterDetailPanel/SubViewportContainer2/SubViewport/ScrollContainer/BubbleLogsContainer")
+portrait = NodePath("CharacterDetailPanel/SubViewportContainer/SubViewport/Portrait")
+ctr_shaders = [NodePath("CharacterDetailPanel/SubViewportContainer"), NodePath("CharacterDetailPanel/SubViewportContainer2"), NodePath("CharacterDetailPanel/SubViewportContainer3")]
+time_clock_texture = NodePath("CharacterDetailPanel/SubViewportContainer4/SubViewport/Time/TimeClock")
+panels = [NodePath("CharacterDetailPanel/SubViewportContainer3/SubViewport/Info"), NodePath("CharacterDetailPanel/SubViewportContainer3/SubViewport/Syntom"), NodePath("CharacterDetailPanel/SubViewportContainer3/SubViewport/Elimination")]
+syntom_panel = NodePath("CharacterDetailPanel/SubViewportContainer3/SubViewport/Syntom/VBoxContainer/SyntomPanel")
+elimination_panel = NodePath("CharacterDetailPanel/SubViewportContainer3/SubViewport/Elimination/VBoxContainer2/VBoxContainer")
+parasite_name_label = NodePath("BookParasite/MarginContainer/VBoxContainer/Control/ParasiteName")
+parasite_pattner_label = NodePath("BookParasite/MarginContainer/VBoxContainer/VBoxContainer3/VBoxContainer/Pattner")
+symptom_desc_label = NodePath("BookParasite/MarginContainer/VBoxContainer/VBoxContainer3/Symtom/SymtomDescription")
+elimination_desc_label = NodePath("BookParasite/MarginContainer/VBoxContainer/VBoxContainer3/Elimination/EliminationDescription")
+texture_parasite = NodePath("BookParasite/MarginContainer/VBoxContainer/Control/TextureRect")
+name_label = NodePath("CharacterDetailPanel/SubViewportContainer3/SubViewport/Info/VBoxContainer/InfoPanel/NameLabel")
+age_label = NodePath("CharacterDetailPanel/SubViewportContainer3/SubViewport/Info/VBoxContainer/InfoPanel/AgeLabel")
+sex_label = NodePath("CharacterDetailPanel/SubViewportContainer3/SubViewport/Info/VBoxContainer/InfoPanel/SexLabel")
+blood_label = NodePath("CharacterDetailPanel/SubViewportContainer3/SubViewport/Info/VBoxContainer/InfoPanel/BloodyType")
+
+[node name="BackgrondPanel" type="Panel" parent="." unique_id=660365817]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CharacterDetailPanel" type="Control" parent="." unique_id=1956601046]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Buttons" type="Control" parent="CharacterDetailPanel" unique_id=1893228054]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 5.0
+offset_top = 150.0
+offset_right = 45.0
+offset_bottom = 170.0
+
+[node name="ButtonPanel" parent="CharacterDetailPanel/Buttons" unique_id=1002225830 instance=ExtResource("4_kfbl3")]
+layout_mode = 1
+offset_left = 233.0
+offset_top = 12.0
+offset_right = 225.0
+offset_bottom = 8.0
+texture_normal = SubResource("AtlasTexture_kfbl3")
+
+[node name="ButtonRight2" parent="CharacterDetailPanel/Buttons" unique_id=923715102 instance=ExtResource("4_kfbl3")]
+layout_mode = 1
+offset_left = 18.0
+offset_top = -11.0
+offset_right = 10.0
+offset_bottom = 1.0
+texture_normal = SubResource("AtlasTexture_3u5es")
+texture_pressed = SubResource("AtlasTexture_w04sh")
+
+[node name="ButtonLeft2" parent="CharacterDetailPanel/Buttons" unique_id=441369173 instance=ExtResource("4_kfbl3")]
+layout_mode = 1
+offset_left = -5.0
+offset_top = -6.0
+offset_right = -13.0
+offset_bottom = 6.0
+texture_normal = SubResource("AtlasTexture_60efd")
+texture_pressed = SubResource("AtlasTexture_ow60o")
+
+[node name="ButtonLibreta" parent="CharacterDetailPanel/Buttons" unique_id=1261389897 instance=ExtResource("4_kfbl3")]
+layout_mode = 1
+offset_left = 59.0
+offset_top = -6.0
+offset_right = 99.0
+offset_bottom = 10.0
+texture_normal = SubResource("AtlasTexture_ns1e4")
+
+[node name="ButtonTutorial" parent="CharacterDetailPanel/Buttons" unique_id=1567927132 instance=ExtResource("4_kfbl3")]
+z_index = 3
+layout_mode = 1
+offset_left = 287.0
+offset_top = -148.0
+offset_right = 279.0
+offset_bottom = -136.0
+texture_normal = SubResource("AtlasTexture_tb2sr")
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="CharacterDetailPanel" unique_id=768931199]
+material = SubResource("ShaderMaterial_fd4fb")
+layout_mode = 0
+offset_left = 25.0
+offset_top = 11.0
+offset_right = 185.0
+offset_bottom = 155.0
+scale = Vector2(0.7, 0.7)
+
+[node name="SubViewport" type="SubViewport" parent="CharacterDetailPanel/SubViewportContainer" unique_id=1318350241]
+disable_3d = true
+handle_input_locally = false
+size = Vector2i(160, 144)
+render_target_update_mode = 4
+
+[node name="Portrait" type="TextureRect" parent="CharacterDetailPanel/SubViewportContainer/SubViewport" unique_id=1893689400]
+offset_right = 160.0
+offset_bottom = 144.0
+texture = ExtResource("3_ismto")
+expand_mode = 1
+
+[node name="Panel" type="Panel" parent="CharacterDetailPanel/SubViewportContainer/SubViewport" unique_id=14223003]
+offset_right = 160.0
+offset_bottom = 150.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_gkot8")
+
+[node name="Count_character" type="Label" parent="CharacterDetailPanel/SubViewportContainer/SubViewport" unique_id=1574048326]
+offset_left = 8.571428
+offset_top = 8.571428
+offset_right = 48.571426
+offset_bottom = 31.571428
+theme = ExtResource("2_36wlx")
+theme_override_colors/font_color = Color(0.74509805, 0.9529412, 0.53333336, 1)
+theme_override_font_sizes/font_size = 16
+text = "5/9"
+
+[node name="SubViewportContainer3" type="SubViewportContainer" parent="CharacterDetailPanel" unique_id=296623189]
+material = SubResource("ShaderMaterial_gkot8")
+layout_mode = 0
+offset_left = 189.0
+offset_top = 16.0
+offset_right = 489.0
+offset_bottom = 256.0
+rotation = -0.04712389
+scale = Vector2(0.25, 0.25)
+
+[node name="SubViewport" type="SubViewport" parent="CharacterDetailPanel/SubViewportContainer3" unique_id=939100913]
+handle_input_locally = false
+size = Vector2i(300, 260)
+render_target_update_mode = 4
+
+[node name="Info" type="MarginContainer" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport" unique_id=1874366891]
+offset_right = 300.0
+offset_bottom = 260.0
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Info" unique_id=821554040]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Info/VBoxContainer" unique_id=447927845]
+layout_mode = 2
+theme = ExtResource("2_36wlx")
+theme_override_colors/font_color = Color(0.74509805, 0.9529412, 0.53333336, 1)
+theme_override_font_sizes/font_size = 27
+text = "UI_INFO_LABEL"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Info/VBoxContainer" unique_id=927642390]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.74509805, 0.9529412, 0.53333336, 1)
+theme_override_font_sizes/font_size = 20
+text = "--------------------------------------------"
+
+[node name="InfoPanel" type="VBoxContainer" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Info/VBoxContainer" unique_id=1967863750]
+layout_mode = 2
+theme = ExtResource("2_36wlx")
+theme_override_constants/separation = 1
+alignment = 1
+
+[node name="NameLabel" type="Label" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Info/VBoxContainer/InfoPanel" unique_id=1016753434]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.74509805, 0.9529412, 0.53333336, 1)
+theme_override_font_sizes/font_size = 24
+text = "Name: Juan"
+
+[node name="AgeLabel" type="Label" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Info/VBoxContainer/InfoPanel" unique_id=73444300]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.74509805, 0.9529412, 0.53333336, 1)
+theme_override_font_sizes/font_size = 24
+text = "Age: 21"
+
+[node name="SexLabel" type="Label" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Info/VBoxContainer/InfoPanel" unique_id=1703479127]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.74509805, 0.9529412, 0.53333336, 1)
+theme_override_font_sizes/font_size = 24
+text = "Sex: M"
+
+[node name="BloodyType" type="Label" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Info/VBoxContainer/InfoPanel" unique_id=958423620]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.74509805, 0.9529412, 0.53333336, 1)
+theme_override_font_sizes/font_size = 24
+
+[node name="Syntom" type="MarginContainer" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport" unique_id=1727645667]
+visible = false
+offset_right = 300.0
+offset_bottom = 260.0
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Syntom" unique_id=558444725]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Syntom/VBoxContainer" unique_id=165489079]
+layout_mode = 2
+theme = ExtResource("2_36wlx")
+theme_override_colors/font_color = Color(0.74509805, 0.9529412, 0.53333336, 1)
+theme_override_font_sizes/font_size = 27
+text = "UI_SYMPTOM_LABEL"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Syntom/VBoxContainer" unique_id=870161428]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.43914846, 0.61719054, 0.23167333, 1)
+text = "------------------------------------------------------"
+
+[node name="SyntomPanel" type="VBoxContainer" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Syntom/VBoxContainer" unique_id=1916158578]
+layout_mode = 2
+theme = ExtResource("2_36wlx")
+alignment = 1
+
+[node name="ButtonActionID" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Syntom/VBoxContainer/SyntomPanel" unique_id=476473729 instance=ExtResource("6_gunnj")]
+layout_mode = 2
+id = "s_abdom"
+
+[node name="ButtonActionID2" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Syntom/VBoxContainer/SyntomPanel" unique_id=1027649999 instance=ExtResource("6_gunnj")]
+layout_mode = 2
+id = "s_blackveins"
+
+[node name="ButtonActionID3" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Syntom/VBoxContainer/SyntomPanel" unique_id=137392971 instance=ExtResource("6_gunnj")]
+layout_mode = 2
+id = "s_pupils"
+
+[node name="ButtonActionID4" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Syntom/VBoxContainer/SyntomPanel" unique_id=1750535617 instance=ExtResource("6_gunnj")]
+layout_mode = 2
+id = "s_fever"
+
+[node name="ButtonActionID5" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Syntom/VBoxContainer/SyntomPanel" unique_id=1838975167 instance=ExtResource("6_gunnj")]
+layout_mode = 2
+id = "s_insom"
+
+[node name="ButtonActionID6" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Syntom/VBoxContainer/SyntomPanel" unique_id=403501692 instance=ExtResource("6_gunnj")]
+layout_mode = 2
+id = "s_spasm"
+
+[node name="Elimination" type="MarginContainer" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport" unique_id=618657993]
+visible = false
+offset_right = 300.0
+offset_bottom = 260.0
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Elimination" unique_id=2128507239]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Elimination/VBoxContainer2" unique_id=1735035971]
+layout_mode = 2
+theme = ExtResource("2_36wlx")
+theme_override_colors/font_color = Color(0.74509805, 0.9529412, 0.53333336, 1)
+theme_override_font_sizes/font_size = 27
+text = "UI_ELIMINATION_LABEL"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Elimination/VBoxContainer2" unique_id=564993932]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.74509805, 0.9529412, 0.53333336, 1)
+theme_override_font_sizes/font_size = 27
+text = "--------------------------------"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Elimination/VBoxContainer2" unique_id=1791785937]
+layout_mode = 2
+alignment = 1
+
+[node name="ButtonActionID" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Elimination/VBoxContainer2/VBoxContainer" unique_id=1661263036 instance=ExtResource("6_gunnj")]
+layout_mode = 2
+id = "e_gas"
+
+[node name="ButtonActionID2" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Elimination/VBoxContainer2/VBoxContainer" unique_id=1750558457 instance=ExtResource("6_gunnj")]
+layout_mode = 2
+id = "e_siren"
+
+[node name="ButtonActionID3" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Elimination/VBoxContainer2/VBoxContainer" unique_id=1283328241 instance=ExtResource("6_gunnj")]
+layout_mode = 2
+id = "e_temp"
+
+[node name="ButtonActionID4" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport/Elimination/VBoxContainer2/VBoxContainer" unique_id=1685890135 instance=ExtResource("6_gunnj")]
+layout_mode = 2
+id = "e_electricity"
+
+[node name="WinLose" type="MarginContainer" parent="CharacterDetailPanel/SubViewportContainer3/SubViewport" unique_id=29648031]
+visible = false
+offset_right = 300.0
+offset_bottom = 260.0
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="SubViewportContainer2" type="SubViewportContainer" parent="CharacterDetailPanel" unique_id=975469864]
+material = SubResource("ShaderMaterial_hb842")
+layout_mode = 0
+offset_left = 30.0
+offset_top = 132.0
+offset_right = 446.0
+offset_bottom = 212.0
+scale = Vector2(0.25, 0.25)
+
+[node name="SubViewport" type="SubViewport" parent="CharacterDetailPanel/SubViewportContainer2" unique_id=1689087858]
+disable_3d = true
+handle_input_locally = false
+size = Vector2i(420, 59)
+size_2d_override_stretch = true
+render_target_update_mode = 4
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CharacterDetailPanel/SubViewportContainer2/SubViewport" unique_id=1376837404]
+custom_maximum_size = Vector2(440, 50)
+offset_left = 12.0
+offset_right = 412.0
+offset_bottom = 50.0
+theme = ExtResource("2_36wlx")
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+
+[node name="BubbleLogsContainer" type="VBoxContainer" parent="CharacterDetailPanel/SubViewportContainer2/SubViewport/ScrollContainer" unique_id=691309403]
+layout_mode = 2
+theme_override_constants/separation = 1
+
+[node name="DialogueBubble" parent="CharacterDetailPanel/SubViewportContainer2/SubViewport/ScrollContainer/BubbleLogsContainer" unique_id=914229795 instance=ExtResource("4_ukt71")]
+layout_mode = 2
+
+[node name="SubViewportContainer4" type="SubViewportContainer" parent="CharacterDetailPanel" unique_id=1527469527]
+material = SubResource("ShaderMaterial_15g7n")
+layout_mode = 0
+offset_left = 284.0
+offset_top = 117.0
+offset_right = 316.0
+offset_bottom = 137.0
+
+[node name="SubViewport" type="SubViewport" parent="CharacterDetailPanel/SubViewportContainer4" unique_id=1561341595]
+handle_input_locally = false
+size = Vector2i(32, 20)
+render_target_update_mode = 4
+
+[node name="Time" type="MarginContainer" parent="CharacterDetailPanel/SubViewportContainer4/SubViewport" unique_id=2030187362]
+offset_left = -1.0
+offset_top = -1.0
+offset_right = 32.0
+offset_bottom = 21.0
+theme_override_constants/margin_left = 1
+theme_override_constants/margin_top = 1
+theme_override_constants/margin_right = 1
+theme_override_constants/margin_bottom = 1
+
+[node name="TimeClock" type="TextureRect" parent="CharacterDetailPanel/SubViewportContainer4/SubViewport/Time" unique_id=1800395690]
+layout_mode = 2
+texture = SubResource("AtlasTexture_np7bi")
+stretch_mode = 5
+
+[node name="Desktop" type="TextureRect" parent="." unique_id=1797147910]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_dmi07")
+
+[node name="Tutorial" type="TextureRect" parent="." unique_id=1563743145]
+self_modulate = Color(1, 1, 1, 0.79607844)
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("18_rd7b3")
+
+[node name="PanelContainer" type="PanelContainer" parent="Tutorial" unique_id=1353995064]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 38.0
+offset_right = 228.0
+offset_bottom = 109.0
+scale = Vector2(0.25, 0.25)
+theme_override_styles/panel = SubResource("StyleBoxTexture_rd7b3")
+
+[node name="MarginContainer" type="MarginContainer" parent="Tutorial/PanelContainer" unique_id=1520351534]
+layout_mode = 2
+theme_override_constants/margin_left = 6
+theme_override_constants/margin_top = 7
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 6
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Tutorial/PanelContainer/MarginContainer" unique_id=1922391354]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme = ExtResource("2_36wlx")
+text = "UI_TUTORIAL_PERSONAJE"
+fit_content = true
+scroll_active = false
+autowrap_mode = 2
+horizontal_alignment = 1
+
+[node name="PanelContainer2" type="PanelContainer" parent="Tutorial" unique_id=302807006]
+layout_mode = 0
+offset_left = 261.0
+offset_top = 33.0
+offset_right = 486.0
+offset_bottom = 104.0
+scale = Vector2(0.25, 0.25)
+theme_override_styles/panel = SubResource("StyleBoxTexture_rd7b3")
+
+[node name="MarginContainer" type="MarginContainer" parent="Tutorial/PanelContainer2" unique_id=820506273]
+layout_mode = 2
+theme_override_constants/margin_left = 6
+theme_override_constants/margin_top = 7
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 6
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Tutorial/PanelContainer2/MarginContainer" unique_id=440384554]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme = ExtResource("2_36wlx")
+text = "UI_TUTORIAL_PERSONAJE_PANEL"
+fit_content = true
+scroll_active = false
+autowrap_mode = 2
+horizontal_alignment = 1
+
+[node name="PanelContainer3" type="PanelContainer" parent="Tutorial" unique_id=1003975591]
+layout_mode = 0
+offset_left = 265.0
+offset_top = 83.0
+offset_right = 490.0
+offset_bottom = 154.0
+scale = Vector2(0.25, 0.25)
+theme_override_styles/panel = SubResource("StyleBoxTexture_rd7b3")
+
+[node name="MarginContainer" type="MarginContainer" parent="Tutorial/PanelContainer3" unique_id=1885394050]
+layout_mode = 2
+theme_override_constants/margin_left = 6
+theme_override_constants/margin_top = 7
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 6
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Tutorial/PanelContainer3/MarginContainer" unique_id=989846334]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme = ExtResource("2_36wlx")
+text = "UI_TUTORIAL_CLOCK"
+fit_content = true
+scroll_active = false
+autowrap_mode = 2
+horizontal_alignment = 1
+
+[node name="PanelContainer4" type="PanelContainer" parent="Tutorial" unique_id=275913499]
+layout_mode = 0
+offset_left = 223.0
+offset_top = 136.0
+offset_right = 448.0
+offset_bottom = 207.0
+scale = Vector2(0.25, 0.25)
+theme_override_styles/panel = SubResource("StyleBoxTexture_rd7b3")
+
+[node name="MarginContainer" type="MarginContainer" parent="Tutorial/PanelContainer4" unique_id=49708513]
+layout_mode = 2
+theme_override_constants/margin_left = 6
+theme_override_constants/margin_top = 7
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 6
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Tutorial/PanelContainer4/MarginContainer" unique_id=1981309742]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme = ExtResource("2_36wlx")
+text = "UI_TUTORIAL_TECLADO"
+fit_content = true
+scroll_active = false
+autowrap_mode = 2
+horizontal_alignment = 1
+
+[node name="PanelContainer5" type="PanelContainer" parent="Tutorial" unique_id=1068455705]
+layout_mode = 0
+offset_left = 126.0
+offset_top = 112.0
+offset_right = 351.0
+offset_bottom = 183.0
+scale = Vector2(0.25, 0.25)
+theme_override_styles/panel = SubResource("StyleBoxTexture_rd7b3")
+
+[node name="MarginContainer" type="MarginContainer" parent="Tutorial/PanelContainer5" unique_id=871278198]
+layout_mode = 2
+theme_override_constants/margin_left = 6
+theme_override_constants/margin_top = 7
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 6
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Tutorial/PanelContainer5/MarginContainer" unique_id=976837784]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme = ExtResource("2_36wlx")
+text = "UI_TUTORIAL_CHAT"
+fit_content = true
+scroll_active = false
+autowrap_mode = 2
+horizontal_alignment = 1
+
+[node name="PanelContainer6" type="PanelContainer" parent="Tutorial" unique_id=260423020]
+layout_mode = 0
+offset_left = 129.0
+offset_top = 140.0
+offset_right = 354.0
+offset_bottom = 211.0
+scale = Vector2(0.25, 0.25)
+theme_override_styles/panel = SubResource("StyleBoxTexture_rd7b3")
+
+[node name="MarginContainer" type="MarginContainer" parent="Tutorial/PanelContainer6" unique_id=907311623]
+layout_mode = 2
+theme_override_constants/margin_left = 6
+theme_override_constants/margin_top = 7
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 6
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Tutorial/PanelContainer6/MarginContainer" unique_id=1711672617]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme = ExtResource("2_36wlx")
+text = "UI_TUTORIAL_BOOK"
+fit_content = true
+scroll_active = false
+autowrap_mode = 2
+horizontal_alignment = 1
+
+[node name="PanelContainer7" type="PanelContainer" parent="Tutorial" unique_id=1645053242]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 126.0
+offset_right = 228.0
+offset_bottom = 197.0
+scale = Vector2(0.25, 0.25)
+theme_override_styles/panel = SubResource("StyleBoxTexture_rd7b3")
+
+[node name="MarginContainer" type="MarginContainer" parent="Tutorial/PanelContainer7" unique_id=310827626]
+layout_mode = 2
+theme_override_constants/margin_left = 6
+theme_override_constants/margin_top = 7
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 6
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Tutorial/PanelContainer7/MarginContainer" unique_id=1385596555]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme = ExtResource("2_36wlx")
+text = "UI_TUTORIAL_PERSONAJE_LR"
+fit_content = true
+scroll_active = false
+autowrap_mode = 2
+horizontal_alignment = 1
+
+[node name="PanelContainer8" type="PanelContainer" parent="Tutorial" unique_id=7469504]
+layout_mode = 0
+offset_left = 121.0
+offset_top = 16.0
+offset_right = 346.0
+offset_bottom = 87.0
+scale = Vector2(0.25, 0.25)
+theme_override_styles/panel = SubResource("StyleBoxTexture_rd7b3")
+
+[node name="MarginContainer" type="MarginContainer" parent="Tutorial/PanelContainer8" unique_id=1948458813]
+layout_mode = 2
+theme_override_constants/margin_left = 6
+theme_override_constants/margin_top = 7
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 6
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Tutorial/PanelContainer8/MarginContainer" unique_id=1761435262]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme = ExtResource("2_36wlx")
+text = "UI_TUTORIAL_OB"
+fit_content = true
+scroll_active = false
+autowrap_mode = 2
+horizontal_alignment = 1
+
+[node name="PanelContainer9" type="PanelContainer" parent="Tutorial" unique_id=1202052963]
+layout_mode = 0
+offset_left = 233.0
+offset_top = 2.0
+offset_right = 458.0
+offset_bottom = 73.0
+scale = Vector2(0.25, 0.25)
+theme_override_styles/panel = SubResource("StyleBoxTexture_rd7b3")
+
+[node name="MarginContainer" type="MarginContainer" parent="Tutorial/PanelContainer9" unique_id=672956108]
+layout_mode = 2
+theme_override_constants/margin_left = 6
+theme_override_constants/margin_top = 7
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 6
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Tutorial/PanelContainer9/MarginContainer" unique_id=542650839]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme = ExtResource("2_36wlx")
+text = "UI_TUTORIAL_OFF"
+fit_content = true
+scroll_active = false
+autowrap_mode = 2
+horizontal_alignment = 1
+
+[node name="BookParasite" type="TextureRect" parent="." unique_id=2001301742]
+z_index = 1
+layout_mode = 0
+offset_top = 180.0
+offset_right = 320.0
+offset_bottom = 360.00006
+texture = ExtResource("7_aw33w")
+
+[node name="MarginContainer" type="MarginContainer" parent="BookParasite" unique_id=481254061]
+layout_mode = 0
+offset_left = 86.0
+offset_top = 18.0
+offset_right = 240.0
+offset_bottom = 177.0
+theme_override_constants/margin_left = 8
+
+[node name="VBoxContainer" type="VBoxContainer" parent="BookParasite/MarginContainer" unique_id=1810227650]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="Control" type="Control" parent="BookParasite/MarginContainer/VBoxContainer" unique_id=609554036]
+custom_maximum_size = Vector2(-1, 80)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="BookParasite/MarginContainer/VBoxContainer/Control" unique_id=1375904191]
+custom_minimum_size = Vector2(103, 96)
+layout_mode = 0
+offset_left = -14.0
+offset_top = -2.0
+offset_right = 94.0
+offset_bottom = 94.0
+scale = Vector2(0.9, 0.9)
+texture = SubResource("AtlasTexture_rd7b3")
+
+[node name="ParasiteName" type="Label" parent="BookParasite/MarginContainer/VBoxContainer/Control" unique_id=30770260]
+layout_mode = 0
+offset_left = 82.0
+offset_top = 20.0
+offset_right = 121.0
+offset_bottom = 31.0
+scale = Vector2(0.25, 0.25)
+theme_override_colors/font_color = Color(0.27752772, 0.27752772, 0.27752772, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.19215687)
+theme_override_constants/outline_size = 0
+theme_override_fonts/font = ExtResource("18_qucoa")
+theme_override_font_sizes/font_size = 52
+text = "Parasito A"
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="BookParasite/MarginContainer/VBoxContainer" unique_id=238442668]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="BookParasite/MarginContainer/VBoxContainer/VBoxContainer3" unique_id=1723881495]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+
+[node name="Pattner" type="RichTextLabel" parent="BookParasite/MarginContainer/VBoxContainer/VBoxContainer3/VBoxContainer" unique_id=273134546]
+layout_mode = 2
+theme_override_colors/default_color = Color(0.29411766, 0.29411766, 0.29411766, 1)
+theme_override_constants/line_separation = -8
+theme_override_fonts/normal_font = ExtResource("18_qucoa")
+theme_override_font_sizes/normal_font_size = 10
+text = "Patron: siempre mata al mas joven"
+fit_content = true
+scroll_active = false
+autowrap_mode = 2
+
+[node name="Symtom" type="VBoxContainer" parent="BookParasite/MarginContainer/VBoxContainer/VBoxContainer3" unique_id=845473430]
+layout_mode = 2
+theme_override_constants/separation = -3
+
+[node name="SymtomTitle" type="Label" parent="BookParasite/MarginContainer/VBoxContainer/VBoxContainer3/Symtom" unique_id=1430609325]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.27752772, 0.27752772, 0.27752772, 1)
+theme_override_constants/outline_size = 0
+theme_override_fonts/font = ExtResource("18_qucoa")
+theme_override_font_sizes/font_size = 10
+text = "UI_SYMPTOM_LABEL"
+
+[node name="SymtomDescription" type="RichTextLabel" parent="BookParasite/MarginContainer/VBoxContainer/VBoxContainer3/Symtom" unique_id=726011504]
+layout_mode = 2
+theme_override_colors/default_color = Color(0.3180198, 0.31801978, 0.31801975, 1)
+theme_override_constants/line_separation = -3
+theme_override_fonts/normal_font = ExtResource("18_qucoa")
+theme_override_font_sizes/normal_font_size = 8
+text = "Rigidez, Temperatura alta, insomio."
+fit_content = true
+
+[node name="Elimination" type="VBoxContainer" parent="BookParasite/MarginContainer/VBoxContainer/VBoxContainer3" unique_id=1683468733]
+layout_mode = 2
+theme_override_constants/separation = -3
+
+[node name="EliminationTitle" type="Label" parent="BookParasite/MarginContainer/VBoxContainer/VBoxContainer3/Elimination" unique_id=1949490595]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.2231029, 0.2231029, 0.22310287, 1)
+theme_override_fonts/font = ExtResource("18_qucoa")
+theme_override_font_sizes/font_size = 10
+text = "UI_ELIMINATION_LABEL"
+
+[node name="EliminationDescription" type="RichTextLabel" parent="BookParasite/MarginContainer/VBoxContainer/VBoxContainer3/Elimination" unique_id=1775980148]
+layout_mode = 2
+theme_override_colors/default_color = Color(0.3180198, 0.31801978, 0.31801975, 1)
+theme_override_constants/line_separation = -3
+theme_override_fonts/normal_font = ExtResource("18_qucoa")
+theme_override_font_sizes/normal_font_size = 10
+text = "sonido"
+fit_content = true
+
+[node name="NextAnimationTexture" type="TextureRect" parent="BookParasite" unique_id=1579032722]
+layout_mode = 0
+offset_right = 320.00006
+offset_bottom = 180.00015
+texture = SubResource("AtlasTexture_oxop7")
+
+[node name="DesktopButton" parent="BookParasite" unique_id=1532273927 instance=ExtResource("4_kfbl3")]
+layout_mode = 1
+offset_left = 220.0
+offset_top = 21.0
+offset_right = -52.0
+offset_bottom = -111.00006
+texture_normal = SubResource("AtlasTexture_qucoa")
+texture_pressed = null
+
+[node name="DesktopButton2" parent="BookParasite" unique_id=412112812 instance=ExtResource("4_kfbl3")]
+layout_mode = 1
+offset_left = 220.0
+offset_top = 43.0
+offset_right = -52.0
+offset_bottom = -89.00006
+texture_normal = SubResource("AtlasTexture_saxtv")
+texture_pressed = null
+
+[node name="DesktopButton3" parent="BookParasite" unique_id=981156311 instance=ExtResource("4_kfbl3")]
+layout_mode = 1
+offset_left = 220.0
+offset_top = 67.0
+offset_right = -52.0
+offset_bottom = -65.00006
+texture_normal = SubResource("AtlasTexture_d37jh")
+texture_pressed = null
+
+[node name="DesktopButton4" parent="BookParasite" unique_id=1918025868 instance=ExtResource("4_kfbl3")]
+layout_mode = 1
+offset_left = 220.0
+offset_top = 91.0
+offset_right = -52.0
+offset_bottom = -41.00006
+texture_normal = SubResource("AtlasTexture_e371o")
+texture_pressed = null
+
+[node name="Button" type="Button" parent="BookParasite" unique_id=279619503]
+layout_mode = 0
+offset_left = 222.0
+offset_top = 19.0
+offset_right = 237.0
+offset_bottom = 33.0
+theme_override_colors/font_color = Color(0.29411766, 0.29411766, 0.29411766, 1)
+theme_override_fonts/font = ExtResource("19_qucoa")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxFlat_np7bi")
+text = "X"
+flat = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=681777297]
+libraries/ = SubResource("AnimationLibrary_gunnj")
+autoplay = &"RESET"
+
+[node name="PauseControl" type="Control" parent="." unique_id=1850356364]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="GameOverScreen" type="Control" parent="." unique_id=1045658215]
+visible = false
+z_index = 5
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="GameOverScreen" unique_id=461978012]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -60.0
+offset_top = -38.0
+offset_right = 60.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_fd4fb")
+
+[node name="MarginContainer" type="MarginContainer" parent="GameOverScreen/PanelContainer" unique_id=1594603906]
+layout_mode = 2
+theme_override_constants/margin_left = 1
+theme_override_constants/margin_top = 1
+theme_override_constants/margin_right = 1
+theme_override_constants/margin_bottom = 1
+
+[node name="TextGameOver" type="RichTextLabel" parent="GameOverScreen/PanelContainer/MarginContainer" unique_id=1444496805]
+layout_mode = 2
+theme = ExtResource("2_36wlx")
+theme_override_colors/default_color = Color(0.9019608, 0.84313726, 0.6627451, 1)
+theme_override_font_sizes/normal_font_size = 9
+text = "Erradicado: Silenciono aniquilo a todos"
+fit_content = true
+scroll_active = false
+autowrap_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="CharacterDetailPanel/Buttons/ButtonPanel" to="." method="_on_next_panel"]
+[connection signal="pressed" from="CharacterDetailPanel/Buttons/ButtonRight2" to="." method="_on_press_next_character"]
+[connection signal="pressed" from="CharacterDetailPanel/Buttons/ButtonLeft2" to="." method="_on_press_last_character"]
+[connection signal="pressed" from="CharacterDetailPanel/Buttons/ButtonLibreta" to="." method="_on_open_libreta"]
+[connection signal="pressed" from="CharacterDetailPanel/Buttons/ButtonTutorial" to="." method="_on_tutorial_pressed"]
+[connection signal="pressed" from="BookParasite/DesktopButton" to="." method="_change" binds= [0]]
+[connection signal="pressed" from="BookParasite/DesktopButton2" to="." method="_change" binds= [1]]
+[connection signal="pressed" from="BookParasite/DesktopButton3" to="." method="_change" binds= [2]]
+[connection signal="pressed" from="BookParasite/DesktopButton4" to="." method="_change" binds= [3]]
+[connection signal="pressed" from="BookParasite/Button" to="." method="_close_libreta"]

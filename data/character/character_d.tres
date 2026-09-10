@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Character" format=3 uid="uid://bmk3ufemh1xgx"]
+
+[ext_resource type="Script" uid="uid://d1u7lndlox8yw" path="res://resource/character.gd" id="1_2p46a"]
+[ext_resource type="Texture2D" uid="uid://dnifugy3bwuws" path="res://asset/characters/persons4.png" id="1_pf61g"]
+
+[resource]
+script = ExtResource("1_2p46a")
+id = "c_d"
+normal_portrait = ExtResource("1_pf61g")
+age = 70
+blood_type = "A"
+sex = "F"
+name_key = "Dorothy"
+metadata/_custom_type_script = "uid://d1u7lndlox8yw"

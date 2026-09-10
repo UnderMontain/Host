@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="ParasiteType" format=3 uid="uid://dvo7pxq7fmcg6"]
+
+[ext_resource type="Texture2D" uid="uid://cmfxwytcp8222" path="res://asset/ui/circulotiempo2_18x18.png" id="1_2j354"]
+[ext_resource type="Script" uid="uid://hen87iwijc87" path="res://resource/parasite_type.gd" id="1_xmm32"]
+[ext_resource type="Texture2D" uid="uid://b5wer50nqyh07" path="res://asset/parasite/gusanosfotos.png" id="2_qs7ig"]
+[ext_resource type="AudioStream" uid="uid://b5oknrf42o68n" path="res://asset/sound/elimination/gas.mp3" id="3_uw1x2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_saxtv"]
+atlas = ExtResource("2_qs7ig")
+region = Rect2(0, 0, 108, 96)
+filter_clip = true
+
+[resource]
+script = ExtResource("1_xmm32")
+id = "p_a"
+display_name_key = "P_NAME_A"
+texture_icon = SubResource("AtlasTexture_saxtv")
+kill_pattern = "young"
+kill_pattern_description = "P_PATT_DESC_BOOK_A"
+guaranteed_symptom_ids = Array[String](["s_blackveins", "s_abdom"])
+way_to_kill_id = "e_gas"
+way_to_kill_name = "E_GAS_NAME"
+way_to_kill_description = "E_GAS_BOOK"
+way_to_kill_key_log_true = "E_GAS_DESC_T"
+way_to_kill_key_log_false = "E_GAS_DESC_F"
+result_true = "E_GAS_RESULT_T"
+result_false = "E_GAS_RESULT_F"
+sound_elimination = ExtResource("3_uw1x2")
+cost_texture_elimination = ExtResource("1_2j354")
+metadata/_custom_type_script = "uid://hen87iwijc87"

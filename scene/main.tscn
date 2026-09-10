@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://bssx6vdicvca3"]
+
+[ext_resource type="Script" uid="uid://dnmfk1yjxww64" path="res://scene/main.gd" id="1_itxqv"]
+[ext_resource type="Script" uid="uid://d1u7lndlox8yw" path="res://resource/character.gd" id="2_wp4xf"]
+[ext_resource type="Resource" uid="uid://rh8uy60ck4eb" path="res://data/character/character_a.tres" id="3_gn2wi"]
+[ext_resource type="Script" uid="uid://hen87iwijc87" path="res://resource/parasite_type.gd" id="4_b5f6u"]
+[ext_resource type="Resource" uid="uid://cjmknqs3uw3wo" path="res://data/character/character_b.tres" id="4_p8adh"]
+[ext_resource type="Resource" uid="uid://chv0mts701krh" path="res://data/character/character_c.tres" id="5_oldxj"]
+[ext_resource type="Resource" uid="uid://dvo7pxq7fmcg6" path="res://data/parasite/parasite_a.tres" id="5_tqoya"]
+[ext_resource type="Resource" uid="uid://bmk3ufemh1xgx" path="res://data/character/character_d.tres" id="6_4jm02"]
+[ext_resource type="Script" uid="uid://3o58u4dei4ym" path="res://resource/symptom.gd" id="6_k65ib"]
+[ext_resource type="Resource" uid="uid://uah1pb6uth71" path="res://data/character/character_e.tres" id="7_vneqc"]
+[ext_resource type="Resource" uid="uid://doddflitpjgrj" path="res://data/parasite/parasite_b.tres" id="8_hybxs"]
+[ext_resource type="Resource" uid="uid://cdq0a33ojs15e" path="res://data/character/character_f.tres" id="8_io27d"]
+[ext_resource type="Resource" uid="uid://sk7pyqrj1yai" path="res://data/character/character_g.tres" id="9_fa8t4"]
+[ext_resource type="Resource" uid="uid://d3fwxtbrfhci7" path="res://data/parasite/parasite_c.tres" id="9_v2gmf"]
+[ext_resource type="Resource" uid="uid://b8nxeji7w6ptx" path="res://data/parasite/parasite_d.tres" id="10_jcbur"]
+[ext_resource type="Resource" uid="uid://sexpnrns1lwk" path="res://data/character/character_h.tres" id="10_rg6nf"]
+[ext_resource type="Resource" uid="uid://bmi58spbiq1tc" path="res://data/character/character_i.tres" id="11_mjuaj"]
+[ext_resource type="Resource" uid="uid://d11ahic2pkshe" path="res://data/symptom/abdominal_pain.tres" id="12_tv8i1"]
+[ext_resource type="Texture2D" uid="uid://bfiwfa1k1jthp" path="res://asset/etc/Cursor.png" id="12_wscrc"]
+[ext_resource type="Resource" uid="uid://dmrjbrdaeigbe" path="res://data/symptom/black_veins.tres" id="13_0vlqb"]
+[ext_resource type="Resource" uid="uid://dyof25xfhoist" path="res://data/symptom/fever.tres" id="13_v2gmf"]
+[ext_resource type="Resource" uid="uid://d04dtsv8qhhv0" path="res://data/symptom/dilated_pupils.tres" id="14_gjnwh"]
+[ext_resource type="Resource" uid="uid://by57beelrx7gg" path="res://data/symptom/insomnia.tres" id="16_fdqew"]
+[ext_resource type="Resource" uid="uid://l1qk3m6cge7a" path="res://data/symptom/spasms.tres" id="17_0d4pv"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oxop7"]
+atlas = ExtResource("12_wscrc")
+region = Rect2(0, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wscrc"]
+atlas = ExtResource("12_wscrc")
+region = Rect2(96, 0, 96, 96)
+
+[node name="Main" type="Node" unique_id=1496602974]
+script = ExtResource("1_itxqv")
+characters = Array[ExtResource("2_wp4xf")]([ExtResource("3_gn2wi"), ExtResource("4_p8adh"), ExtResource("5_oldxj"), ExtResource("6_4jm02"), ExtResource("7_vneqc"), ExtResource("8_io27d"), ExtResource("9_fa8t4"), ExtResource("10_rg6nf"), ExtResource("11_mjuaj")])
+parasites_type = Array[ExtResource("4_b5f6u")]([ExtResource("5_tqoya"), ExtResource("8_hybxs"), ExtResource("9_v2gmf"), ExtResource("10_jcbur")])
+symptoms = Array[ExtResource("6_k65ib")]([ExtResource("12_tv8i1"), ExtResource("13_0vlqb"), ExtResource("14_gjnwh"), ExtResource("13_v2gmf"), ExtResource("16_fdqew"), ExtResource("17_0d4pv")])
+cursor_normal = SubResource("AtlasTexture_oxop7")
+cursor_click = SubResource("AtlasTexture_wscrc")
+
+[node name="CurrentSceneContainer" type="Node" parent="." unique_id=1291875739]
+
+[node name="FadeLayer" type="CanvasLayer" parent="." unique_id=1807182539]
+
+[node name="Fade" type="Panel" parent="FadeLayer" unique_id=892722884]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
