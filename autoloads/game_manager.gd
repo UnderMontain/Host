@@ -46,7 +46,9 @@ func start_new_game():
 
 	kill_survivor()
 
-	await SceneManager.change_scene(level_path)
+	var loaded: bool = await SceneManager.change_scene(level_path)
+	if not loaded:
+		return
 
 	updated_clock.emit(time_remaining)
 	character_changed.emit(characters.front())
