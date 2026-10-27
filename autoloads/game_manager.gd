@@ -148,9 +148,16 @@ func kill_survivor():
 
 			if victim == null:
 				victim = alive_others[randi() % alive_others.size()]
+		_:
+			push_error("kill_survivor: kill_pattern desconocido: " + str(current_parasite.kill_pattern))
+			victim = alive_others[randi() % alive_others.size()]
 	
 	
 	
+	if victim == null:
+		push_error("kill_survivor: no se pudo elegir víctima, se elige una al azar")
+		victim = alive_others.pick_random()
+
 	victim.is_alive = false
 	victim.conversation_log.append({
 		"speaker_type": "system",
@@ -190,7 +197,10 @@ func try_elimination(id_elimination: String):
 	
 	_on_elimination_is.emit(true)
 	var parasite = get_parasite_by_elimination_id(id_elimination)
-	AudioManager.play_sfx(parasite.sound_elimination)
+	if parasite == null:
+		push_error("try_elimination: id de eliminación desconocido: " + id_elimination)
+	else:
+		AudioManager.play_sfx(parasite.sound_elimination)
 	await get_tree().create_timer(4.0).timeout
 
 	var is_finish_time: bool = avance_time(8)
@@ -226,11 +236,10 @@ func consult_symptom(id_symtom: String):
 		if id_symtom == symtom.id:
 			return
 	
-	var target_symptom: Symptom
-	for symptom in all_symptom_types:
-		if symptom.id == id_symtom:
-			target_symptom = symptom
-			continue
+	var target_symptom: Symptom = get_symptom_by_id(id_symtom)
+	if target_symptom == null:
+		push_error("consult_symptom: id de síntoma desconocido: " + id_symtom)
+		return
 	
 	var result = id_symtom in character.actived_symptoms_ids
 	character.symptoms_consulted_ids.append({

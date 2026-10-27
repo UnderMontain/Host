@@ -166,6 +166,9 @@ func _update_clock(time: int):
 	clock_atlas.region = new_region
 
 func _build_page_parasite(index: int):
+	if index < 0 or index >= GameManager.all_parasite_types.size():
+		push_error("_build_page_parasite: índice fuera de rango: %d" % index)
+		return
 	var parasite: = GameManager.all_parasite_types[index]
 	
 	texture_parasite.texture = parasite.texture_icon
@@ -175,7 +178,11 @@ func _build_page_parasite(index: int):
 	#Sintomas
 	var text_builded : Array = []
 	for id in parasite.guaranteed_symptom_ids:
-		text_builded.append(tr(GameManager.get_symptom_by_id(id).description_book))
+		var page_symptom: Symptom = GameManager.get_symptom_by_id(id)
+		if page_symptom == null:
+			push_error("_build_page_parasite: id de síntoma desconocido: " + id)
+			continue
+		text_builded.append(tr(page_symptom.description_book))
 	symptom_desc_label.text = "%s" % [", ".join(text_builded)]
 	#Elimination
 	elimination_desc_label.text = tr(parasite.way_to_kill_description)
