@@ -29,23 +29,26 @@ var focus_character_index: int
 var is_paused: bool = false
 
 func start_new_game():
-	await SceneManager.change_scene(level_path)
 	triggered_thresholds.clear()
 	focus_character_index = 0
 	is_game_active = true
 	is_paused = false
 	get_tree().paused = false
 	time_remaining = 16
-	updated_clock.emit(time_remaining)
+
 	characters.clear()
 	pick_randoms_character(9)
 	current_parasite = all_parasite_types[randi() % all_parasite_types.size()]
 	infected_character = characters[randi() % characters.size()]
 	infected_character.is_infected = true
-	
+
 	_assing_symptom()
-	
+
 	kill_survivor()
+
+	await SceneManager.change_scene(level_path)
+
+	updated_clock.emit(time_remaining)
 	character_changed.emit(characters.front())
 
 
