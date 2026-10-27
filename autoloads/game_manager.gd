@@ -163,10 +163,24 @@ func kill_survivor():
 	
 
 func change_character(dir: int): # -1 izq / 1 derecha
+	if not is_game_active:
+		return
 	focus_character_index = wrapi(focus_character_index + dir, 0, characters.size())
 	character_changed.emit(characters[focus_character_index])
 
+func _finish_game(won: bool) -> void:
+	if not is_game_active:
+		return
+	is_game_active = false
+	game_over.emit(won)
+	if not won:
+		AudioManager.play_soundtrack(PERDER)
+	await get_tree().create_timer(6.0).timeout
+	SceneManager.change_scene("res://ui/main_menu/main_menu.tscn")
+
 func try_elimination(id_elimination: String):
+	if not is_game_active:
+		return
 	var character = characters[focus_character_index]
 	for elimination in character.elimination_consulted_ids:
 		if id_elimination == elimination.id:
@@ -194,22 +208,17 @@ func try_elimination(id_elimination: String):
 	
 	character_changed.emit(characters[focus_character_index])
 	
-	if is_elimined: 
-		game_over.emit(true)
-		await get_tree().create_timer(6.0).timeout
-		SceneManager.change_scene("res://ui/main_menu/main_menu.tscn")
-	if is_finish_time:
-		game_over.emit(false)
-		AudioManager.play_soundtrack(PERDER)
-		await get_tree().create_timer(6.0).timeout
-		SceneManager.change_scene("res://ui/main_menu/main_menu.tscn")
-
 	_on_elimination_is.emit(false)
-	
-	
-	
+
+	if is_elimined:
+		_finish_game(true)
+	elif is_finish_time:
+		_finish_game(false)
+
 
 func consult_symptom(id_symtom: String):
+	if not is_game_active:
+		return
 	var character = characters[focus_character_index]
 	for symtom in character.symptoms_consulted_ids:
 		if id_symtom == symtom.id:
@@ -240,11 +249,9 @@ func consult_symptom(id_symtom: String):
 			"text": tr(target_symptom.description_key_log_false)
 		})
 	var value: bool = avance_time(1)
-	if value: 
-		game_over.emit(false)
-		await get_tree().create_timer(4.0).timeout
-	if value : SceneManager.change_scene("res://ui/main_menu/main_menu.tscn")
 	character_changed.emit(characters[focus_character_index])
+	if value:
+		_finish_game(false)
 
 func avance_time(value: int) -> bool:
 	var previous = time_remaining
