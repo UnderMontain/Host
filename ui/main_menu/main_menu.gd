@@ -8,6 +8,8 @@ const DEFAULT_BUS_LAYOUT = preload("uid://bac5x2d05dil7")
 const CANCION_MENU_LOOP = preload("uid://d0kqpmlyqikbg")
 @onready var option_button: OptionButton = $OpcionMenu/OptionButton
 
+var _starting := false
+
 
 func _ready() -> void:
 	AudioManager.play_soundtrack(CANCION_MENU_LOOP)
@@ -25,6 +27,9 @@ func _ready() -> void:
 		option_button.select(1)
 
 func _on_start_pressed():
+	if _starting:
+		return
+	_starting = true
 	GameManager.start_new_game()
 
 func _on_option_pressed():
