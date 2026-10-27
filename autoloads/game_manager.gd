@@ -30,6 +30,11 @@ var is_paused: bool = false
 
 func start_new_game():
 	await SceneManager.change_scene(level_path)
+	triggered_thresholds.clear()
+	focus_character_index = 0
+	is_game_active = true
+	is_paused = false
+	get_tree().paused = false
 	time_remaining = 16
 	updated_clock.emit(time_remaining)
 	characters.clear()
